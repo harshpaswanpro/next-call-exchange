@@ -1,0 +1,25 @@
+# What you can change without touching the code
+first_test_month: 2009-03     # earlier months are only used for learning
+shares: [0.25, 0.5, 0.75]     # part of each month's real calls the team is allowed to make
+headline_share: 0.5
+stop_after: 3                 # the plain "three tries and stop" rule
+deepest_try: 8                # tries from this one on are treated alike
+caution: 9                    # how strongly a small group is pulled back to average
+
+# who phones the public, by the Reserve Bank's own category
+phones_the_public:
+  NBFC-ICC: true              # investment and credit company: loans to people and firms
+  HFC: true                   # housing finance company: home loans
+  Infrastructure Finance Company: false
+  Core Investment Company: false
+
+outreach:
+  tries: 5                    # most contacts to one lead before a rest
+  days: [0, 2, 5, 9, 14]      # working days after the first contact
+  rest_days: 90
+
+game:
+  months: [2009-08, 2009-10, 2010-03, 2010-06]
+  people: 48
+  calls: 40
+  seed: 7
