@@ -1,0 +1,3449 @@
+{
+ "people": 41188,
+ "calls": 105754,
+ "said_yes": 4640,
+ "rules": {
+  "queue": "Next-call queue",
+  "warm": "Best group first",
+  "round": "One try each, then repeat",
+  "stop": "Down the list, stop after 3",
+  "order": "Down the list"
+ },
+ "trial": {
+  "months": [
+   "2009-03",
+   "2009-04",
+   "2009-05",
+   "2009-06",
+   "2009-07",
+   "2009-08",
+   "2009-09",
+   "2009-10",
+   "2009-11",
+   "2009-12",
+   "2010-03",
+   "2010-04",
+   "2010-05",
+   "2010-06",
+   "2010-07",
+   "2010-08",
+   "2010-09",
+   "2010-10",
+   "2010-11"
+  ],
+  "possible": 3301,
+  "all_calls": 28241,
+  "budgets": [
+   {
+    "share": 0.25,
+    "calls": 7054,
+    "yes": {
+     "queue": 1206,
+     "warm": 1199,
+     "round": 832,
+     "stop": 873,
+     "order": 841
+    },
+    "months": [
+     {
+      "month": "2009-03",
+      "calls": 177,
+      "queue": 42,
+      "warm": 38,
+      "round": 36,
+      "stop": 38,
+      "order": 31
+     },
+     {
+      "month": "2009-04",
+      "calls": 1189,
+      "queue": 139,
+      "warm": 144,
+      "round": 88,
+      "stop": 117,
+      "order": 116
+     },
+     {
+      "month": "2009-05",
+      "calls": 3422,
+      "queue": 181,
+      "warm": 179,
+      "round": 131,
+      "stop": 145,
+      "order": 151
+     },
+     {
+      "month": "2009-06",
+      "calls": 313,
+      "queue": 97,
+      "warm": 97,
+      "round": 72,
+      "stop": 78,
+      "order": 78
+     },
+     {
+      "month": "2009-07",
+      "calls": 97,
+      "queue": 27,
+      "warm": 28,
+      "round": 22,
+      "stop": 27,
+      "order": 30
+     },
+     {
+      "month": "2009-08",
+      "calls": 332,
+      "queue": 97,
+      "warm": 93,
+      "round": 67,
+      "stop": 77,
+      "order": 73
+     },
+     {
+      "month": "2009-09",
+      "calls": 112,
+      "queue": 46,
+      "warm": 46,
+      "round": 26,
+      "stop": 23,
+      "order": 18
+     },
+     {
+      "month": "2009-10",
+      "calls": 170,
+      "queue": 60,
+      "warm": 60,
+      "round": 34,
+      "stop": 40,
+      "order": 40
+     },
+     {
+      "month": "2009-11",
+      "calls": 171,
+      "queue": 67,
+      "warm": 67,
+      "round": 48,
+      "stop": 37,
+      "order": 25
+     },
+     {
+      "month": "2009-12",
+      "calls": 95,
+      "queue": 29,
+      "warm": 30,
+      "round": 26,
+      "stop": 23,
+      "order": 20
+     },
+     {
+      "month": "2010-03",
+      "calls": 123,
+      "queue": 58,
+      "warm": 58,
+      "round": 45,
+      "stop": 44,
+      "order": 44
+     },
+     {
+      "month": "2010-04",
+      "calls": 91,
+      "queue": 38,
+      "warm": 37,
+      "round": 29,
+      "stop": 26,
+      "order": 24
+     },
+     {
+      "month": "2010-05",
+      "calls": 100,
+      "queue": 51,
+      "warm": 50,
+      "round": 34,
+      "stop": 26,
+      "order": 29
+     },
+     {
+      "month": "2010-06",
+      "calls": 100,
+      "queue": 37,
+      "warm": 38,
+      "round": 31,
+      "stop": 34,
+      "order": 34
+     },
+     {
+      "month": "2010-07",
+      "calls": 164,
+      "queue": 66,
+      "warm": 69,
+      "round": 43,
+      "stop": 39,
+      "order": 38
+     },
+     {
+      "month": "2010-08",
+      "calls": 111,
+      "queue": 54,
+      "warm": 51,
+      "round": 34,
+      "stop": 35,
+      "order": 29
+     },
+     {
+      "month": "2010-09",
+      "calls": 140,
+      "queue": 59,
+      "warm": 56,
+      "round": 32,
+      "stop": 30,
+      "order": 27
+     },
+     {
+      "month": "2010-10",
+      "calls": 90,
+      "queue": 34,
+      "warm": 34,
+      "round": 20,
+      "stop": 22,
+      "order": 22
+     },
+     {
+      "month": "2010-11",
+      "calls": 57,
+      "queue": 24,
+      "warm": 24,
+      "round": 14,
+      "stop": 12,
+      "order": 12
+     }
+    ],
+    "gain": 0.434,
+    "gain_range": [
+     0.32,
+     0.615
+    ],
+    "gain_over_warm": 0.006,
+    "gain_over_warm_range": [
+     -0.007,
+     0.02
+    ],
+    "months_won": 18,
+    "months_lost": 1
+   },
+   {
+    "share": 0.5,
+    "calls": 14116,
+    "yes": {
+     "queue": 2032,
+     "warm": 1993,
+     "round": 1727,
+     "stop": 1676,
+     "order": 1633
+    },
+    "months": [
+     {
+      "month": "2009-03",
+      "calls": 354,
+      "queue": 82,
+      "warm": 71,
+      "round": 68,
+      "stop": 74,
+      "order": 67
+     },
+     {
+      "month": "2009-04",
+      "calls": 2379,
+      "queue": 199,
+      "warm": 209,
+      "round": 241,
+      "stop": 174,
+      "order": 181
+     },
+     {
+      "month": "2009-05",
+      "calls": 6844,
+      "queue": 342,
+      "warm": 306,
+      "round": 297,
+      "stop": 257,
+      "order": 239
+     },
+     {
+      "month": "2009-06",
+      "calls": 626,
+      "queue": 172,
+      "warm": 175,
+      "round": 126,
+      "stop": 158,
+      "order": 160
+     },
+     {
+      "month": "2009-07",
+      "calls": 194,
+      "queue": 41,
+      "warm": 46,
+      "round": 39,
+      "stop": 47,
+      "order": 51
+     },
+     {
+      "month": "2009-08",
+      "calls": 664,
+      "queue": 157,
+      "warm": 158,
+      "round": 128,
+      "stop": 131,
+      "order": 134
+     },
+     {
+      "month": "2009-09",
+      "calls": 224,
+      "queue": 69,
+      "warm": 68,
+      "round": 59,
+      "stop": 51,
+      "order": 47
+     },
+     {
+      "month": "2009-10",
+      "calls": 340,
+      "queue": 95,
+      "warm": 94,
+      "round": 87,
+      "stop": 77,
+      "order": 72
+     },
+     {
+      "month": "2009-11",
+      "calls": 343,
+      "queue": 104,
+      "warm": 104,
+      "round": 97,
+      "stop": 92,
+      "order": 88
+     },
+     {
+      "month": "2009-12",
+      "calls": 191,
+      "queue": 53,
+      "warm": 52,
+      "round": 42,
+      "stop": 49,
+      "order": 43
+     },
+     {
+      "month": "2010-03",
+      "calls": 247,
+      "queue": 103,
+      "warm": 100,
+      "round": 82,
+      "stop": 84,
+      "order": 85
+     },
+     {
+      "month": "2010-04",
+      "calls": 183,
+      "queue": 62,
+      "warm": 61,
+      "round": 53,
+      "stop": 53,
+      "order": 52
+     },
+     {
+      "month": "2010-05",
+      "calls": 200,
+      "queue": 78,
+      "warm": 79,
+      "round": 59,
+      "stop": 57,
+      "order": 61
+     },
+     {
+      "month": "2010-06",
+      "calls": 200,
+      "queue": 69,
+      "warm": 71,
+      "round": 58,
+      "stop": 62,
+      "order": 60
+     },
+     {
+      "month": "2010-07",
+      "calls": 328,
+      "queue": 113,
+      "warm": 109,
+      "round": 82,
+      "stop": 91,
+      "order": 87
+     },
+     {
+      "month": "2010-08",
+      "calls": 222,
+      "queue": 84,
+      "warm": 83,
+      "round": 62,
+      "stop": 74,
+      "order": 69
+     },
+     {
+      "month": "2010-09",
+      "calls": 281,
+      "queue": 104,
+      "warm": 101,
+      "round": 73,
+      "stop": 73,
+      "order": 66
+     },
+     {
+      "month": "2010-10",
+      "calls": 181,
+      "queue": 64,
+      "warm": 64,
+      "round": 45,
+      "stop": 41,
+      "order": 40
+     },
+     {
+      "month": "2010-11",
+      "calls": 115,
+      "queue": 41,
+      "warm": 42,
+      "round": 29,
+      "stop": 31,
+      "order": 31
+     }
+    ],
+    "gain": 0.244,
+    "gain_range": [
+     0.178,
+     0.316
+    ],
+    "gain_over_warm": 0.02,
+    "gain_over_warm_range": [
+     -0.009,
+     0.047
+    ],
+    "months_won": 18,
+    "months_lost": 1
+   },
+   {
+    "share": 0.75,
+    "calls": 21176,
+    "yes": {
+     "queue": 2743,
+     "warm": 2730,
+     "round": 2570,
+     "stop": 2490,
+     "order": 2385
+    },
+    "months": [
+     {
+      "month": "2009-03",
+      "calls": 531,
+      "queue": 112,
+      "warm": 103,
+      "round": 110,
+      "stop": 109,
+      "order": 94
+     },
+     {
+      "month": "2009-04",
+      "calls": 3568,
+      "queue": 384,
+      "warm": 380,
+      "round": 331,
+      "stop": 233,
+      "order": 234
+     },
+     {
+      "month": "2009-05",
+      "calls": 10266,
+      "queue": 432,
+      "warm": 428,
+      "round": 430,
+      "stop": 382,
+      "order": 353
+     },
+     {
+      "month": "2009-06",
+      "calls": 939,
+      "queue": 222,
+      "warm": 222,
+      "round": 205,
+      "stop": 214,
+      "order": 216
+     },
+     {
+      "month": "2009-07",
+      "calls": 291,
+      "queue": 52,
+      "warm": 59,
+      "round": 52,
+      "stop": 53,
+      "order": 60
+     },
+     {
+      "month": "2009-08",
+      "calls": 996,
+      "queue": 207,
+      "warm": 206,
+      "round": 195,
+      "stop": 213,
+      "order": 206
+     },
+     {
+      "month": "2009-09",
+      "calls": 336,
+      "queue": 89,
+      "warm": 88,
+      "round": 83,
+      "stop": 83,
+      "order": 75
+     },
+     {
+      "month": "2009-10",
+      "calls": 510,
+      "queue": 137,
+      "warm": 138,
+      "round": 130,
+      "stop": 135,
+      "order": 135
+     },
+     {
+      "month": "2009-11",
+      "calls": 514,
+      "queue": 131,
+      "warm": 129,
+      "round": 140,
+      "stop": 135,
+      "order": 131
+     },
+     {
+      "month": "2009-12",
+      "calls": 287,
+      "queue": 76,
+      "warm": 74,
+      "round": 68,
+      "stop": 73,
+      "order": 61
+     },
+     {
+      "month": "2010-03",
+      "calls": 371,
+      "queue": 134,
+      "warm": 132,
+      "round": 123,
+      "stop": 124,
+      "order": 116
+     },
+     {
+      "month": "2010-04",
+      "calls": 275,
+      "queue": 81,
+      "warm": 83,
+      "round": 77,
+      "stop": 78,
+      "order": 72
+     },
+     {
+      "month": "2010-05",
+      "calls": 300,
+      "queue": 101,
+      "warm": 102,
+      "round": 91,
+      "stop": 98,
+      "order": 90
+     },
+     {
+      "month": "2010-06",
+      "calls": 300,
+      "queue": 84,
+      "warm": 85,
+      "round": 79,
+      "stop": 79,
+      "order": 81
+     },
+     {
+      "month": "2010-07",
+      "calls": 492,
+      "queue": 143,
+      "warm": 142,
+      "round": 135,
+      "stop": 141,
+      "order": 129
+     },
+     {
+      "month": "2010-08",
+      "calls": 333,
+      "queue": 98,
+      "warm": 99,
+      "round": 92,
+      "stop": 105,
+      "order": 106
+     },
+     {
+      "month": "2010-09",
+      "calls": 422,
+      "queue": 129,
+      "warm": 129,
+      "round": 117,
+      "stop": 128,
+      "order": 120
+     },
+     {
+      "month": "2010-10",
+      "calls": 272,
+      "queue": 80,
+      "warm": 80,
+      "round": 68,
+      "stop": 64,
+      "order": 63
+     },
+     {
+      "month": "2010-11",
+      "calls": 173,
+      "queue": 51,
+      "warm": 51,
+      "round": 44,
+      "stop": 43,
+      "order": 43
+     }
+    ],
+    "gain": 0.15,
+    "gain_range": [
+     0.066,
+     0.251
+    ],
+    "gain_over_warm": 0.005,
+    "gain_over_warm_range": [
+     -0.004,
+     0.012
+    ],
+    "months_won": 16,
+    "months_lost": 2
+   }
+  ],
+  "same_yes_calls": 10390,
+  "headline": {
+   "share": 0.5,
+   "calls": 14116,
+   "yes": {
+    "queue": 2032,
+    "warm": 1993,
+    "round": 1727,
+    "stop": 1676,
+    "order": 1633
+   },
+   "months": [
+    {
+     "month": "2009-03",
+     "calls": 354,
+     "queue": 82,
+     "warm": 71,
+     "round": 68,
+     "stop": 74,
+     "order": 67
+    },
+    {
+     "month": "2009-04",
+     "calls": 2379,
+     "queue": 199,
+     "warm": 209,
+     "round": 241,
+     "stop": 174,
+     "order": 181
+    },
+    {
+     "month": "2009-05",
+     "calls": 6844,
+     "queue": 342,
+     "warm": 306,
+     "round": 297,
+     "stop": 257,
+     "order": 239
+    },
+    {
+     "month": "2009-06",
+     "calls": 626,
+     "queue": 172,
+     "warm": 175,
+     "round": 126,
+     "stop": 158,
+     "order": 160
+    },
+    {
+     "month": "2009-07",
+     "calls": 194,
+     "queue": 41,
+     "warm": 46,
+     "round": 39,
+     "stop": 47,
+     "order": 51
+    },
+    {
+     "month": "2009-08",
+     "calls": 664,
+     "queue": 157,
+     "warm": 158,
+     "round": 128,
+     "stop": 131,
+     "order": 134
+    },
+    {
+     "month": "2009-09",
+     "calls": 224,
+     "queue": 69,
+     "warm": 68,
+     "round": 59,
+     "stop": 51,
+     "order": 47
+    },
+    {
+     "month": "2009-10",
+     "calls": 340,
+     "queue": 95,
+     "warm": 94,
+     "round": 87,
+     "stop": 77,
+     "order": 72
+    },
+    {
+     "month": "2009-11",
+     "calls": 343,
+     "queue": 104,
+     "warm": 104,
+     "round": 97,
+     "stop": 92,
+     "order": 88
+    },
+    {
+     "month": "2009-12",
+     "calls": 191,
+     "queue": 53,
+     "warm": 52,
+     "round": 42,
+     "stop": 49,
+     "order": 43
+    },
+    {
+     "month": "2010-03",
+     "calls": 247,
+     "queue": 103,
+     "warm": 100,
+     "round": 82,
+     "stop": 84,
+     "order": 85
+    },
+    {
+     "month": "2010-04",
+     "calls": 183,
+     "queue": 62,
+     "warm": 61,
+     "round": 53,
+     "stop": 53,
+     "order": 52
+    },
+    {
+     "month": "2010-05",
+     "calls": 200,
+     "queue": 78,
+     "warm": 79,
+     "round": 59,
+     "stop": 57,
+     "order": 61
+    },
+    {
+     "month": "2010-06",
+     "calls": 200,
+     "queue": 69,
+     "warm": 71,
+     "round": 58,
+     "stop": 62,
+     "order": 60
+    },
+    {
+     "month": "2010-07",
+     "calls": 328,
+     "queue": 113,
+     "warm": 109,
+     "round": 82,
+     "stop": 91,
+     "order": 87
+    },
+    {
+     "month": "2010-08",
+     "calls": 222,
+     "queue": 84,
+     "warm": 83,
+     "round": 62,
+     "stop": 74,
+     "order": 69
+    },
+    {
+     "month": "2010-09",
+     "calls": 281,
+     "queue": 104,
+     "warm": 101,
+     "round": 73,
+     "stop": 73,
+     "order": 66
+    },
+    {
+     "month": "2010-10",
+     "calls": 181,
+     "queue": 64,
+     "warm": 64,
+     "round": 45,
+     "stop": 41,
+     "order": 40
+    },
+    {
+     "month": "2010-11",
+     "calls": 115,
+     "queue": 41,
+     "warm": 42,
+     "round": 29,
+     "stop": 31,
+     "order": 31
+    }
+   ],
+   "gain": 0.244,
+   "gain_range": [
+    0.178,
+    0.316
+   ],
+   "gain_over_warm": 0.02,
+   "gain_over_warm_range": [
+    -0.009,
+    0.047
+   ],
+   "months_won": 18,
+   "months_lost": 1
+  }
+ },
+ "tries": [
+  {
+   "try": 1,
+   "worth": 1.04,
+   "calls": 41188,
+   "yes": 2300
+  },
+  {
+   "try": 2,
+   "worth": 1.1,
+   "calls": 23546,
+   "yes": 1211
+  },
+  {
+   "try": 3,
+   "worth": 1.09,
+   "calls": 12976,
+   "yes": 574
+  },
+  {
+   "try": 4,
+   "worth": 0.9,
+   "calls": 7635,
+   "yes": 249
+  },
+  {
+   "try": 5,
+   "worth": 0.74,
+   "calls": 4984,
+   "yes": 120
+  },
+  {
+   "try": 6,
+   "worth": 0.77,
+   "calls": 3385,
+   "yes": 75
+  },
+  {
+   "try": 7,
+   "worth": 0.65,
+   "calls": 2406,
+   "yes": 38
+  },
+  {
+   "try": 8,
+   "worth": 0.41,
+   "calls": 1777,
+   "yes": 17
+  }
+ ],
+ "shifts": [
+  {
+   "month": "2009-08",
+   "calls": 40,
+   "people": [
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     5,
+     0
+    ],
+    [
+     "new, mobile",
+     5,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     6,
+     0
+    ],
+    [
+     "new, mobile",
+     4,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     4,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     3,
+     0
+    ],
+    [
+     "new, mobile",
+     3,
+     0
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "new, landline",
+     3,
+     0
+    ],
+    [
+     "new, mobile",
+     4,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     3,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     3,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     3,
+     0
+    ],
+    [
+     "new, mobile",
+     4,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ]
+   ],
+   "logs": {
+    "queue": [
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      13,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      1
+     ],
+     [
+      28,
+      0
+     ],
+     [
+      31,
+      0
+     ],
+     [
+      31,
+      1
+     ],
+     [
+      37,
+      1
+     ],
+     [
+      42,
+      1
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      18,
+      0
+     ],
+     [
+      18,
+      0
+     ],
+     [
+      19,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      24,
+      0
+     ],
+     [
+      26,
+      0
+     ]
+    ],
+    "order": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      13,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "group": {
+    "said yes before": 2.44,
+    "spoke before": 0.691,
+    "new, mobile": 1.077,
+    "new, landline": 0.854
+   },
+   "tries": [
+    1.062,
+    1.132,
+    1.092,
+    0.945,
+    0.784,
+    0.754,
+    0.636,
+    0.419
+   ]
+  },
+  {
+   "month": "2009-10",
+   "calls": 40,
+   "people": [
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     3,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     3,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "new, landline",
+     2,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     3,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     4,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     3,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ]
+   ],
+   "logs": {
+    "queue": [
+     [
+      0,
+      1
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      31,
+      1
+     ],
+     [
+      33,
+      1
+     ],
+     [
+      39,
+      1
+     ],
+     [
+      43,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      16,
+      1
+     ],
+     [
+      19,
+      0
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      26,
+      0
+     ],
+     [
+      26,
+      0
+     ],
+     [
+      27,
+      0
+     ],
+     [
+      28,
+      0
+     ],
+     [
+      29,
+      0
+     ],
+     [
+      29,
+      1
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      34,
+      0
+     ],
+     [
+      34,
+      1
+     ],
+     [
+      36,
+      0
+     ],
+     [
+      36,
+      0
+     ],
+     [
+      36,
+      0
+     ],
+     [
+      38,
+      0
+     ],
+     [
+      41,
+      0
+     ],
+     [
+      42,
+      1
+     ]
+    ],
+    "order": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      0
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      13,
+      0
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      16,
+      1
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      18,
+      0
+     ],
+     [
+      18,
+      0
+     ],
+     [
+      19,
+      0
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      20,
+      1
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      24,
+      0
+     ],
+     [
+      24,
+      0
+     ],
+     [
+      25,
+      1
+     ],
+     [
+      26,
+      0
+     ],
+     [
+      26,
+      0
+     ],
+     [
+      27,
+      0
+     ],
+     [
+      28,
+      0
+     ]
+    ]
+   },
+   "group": {
+    "said yes before": 2.112,
+    "spoke before": 0.718,
+    "new, mobile": 1.058,
+    "new, landline": 0.839
+   },
+   "tries": [
+    1.047,
+    1.128,
+    1.095,
+    0.955,
+    0.76,
+    0.782,
+    0.621,
+    0.417
+   ]
+  },
+  {
+   "month": "2010-03",
+   "calls": 40,
+   "people": [
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     6,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     4,
+     0
+    ],
+    [
+     "spoke before",
+     3,
+     1
+    ],
+    [
+     "said yes before",
+     7,
+     0
+    ],
+    [
+     "spoke before",
+     3,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     3,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     4,
+     0
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     5,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "new, landline",
+     7,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     3,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     3,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     1
+    ]
+   ],
+   "logs": {
+    "queue": [
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      22,
+      1
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      28,
+      1
+     ],
+     [
+      30,
+      1
+     ],
+     [
+      32,
+      0
+     ],
+     [
+      32,
+      0
+     ],
+     [
+      32,
+      0
+     ],
+     [
+      37,
+      1
+     ],
+     [
+      38,
+      1
+     ],
+     [
+      42,
+      1
+     ],
+     [
+      44,
+      1
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ]
+    ],
+    "order": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      0
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      12,
+      1
+     ],
+     [
+      13,
+      0
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      16,
+      1
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      0
+     ]
+    ]
+   },
+   "group": {
+    "said yes before": 1.901,
+    "spoke before": 0.752,
+    "new, mobile": 1.045,
+    "new, landline": 0.818
+   },
+   "tries": [
+    1.043,
+    1.124,
+    1.087,
+    0.916,
+    0.756,
+    0.746,
+    0.66,
+    0.418
+   ]
+  },
+  {
+   "month": "2010-06",
+   "calls": 40,
+   "people": [
+    [
+     "spoke before",
+     2,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     5,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     2,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     0
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     3,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     0
+    ],
+    [
+     "said yes before",
+     3,
+     1
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     3,
+     1
+    ],
+    [
+     "said yes before",
+     3,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     4,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     1,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     2,
+     0
+    ],
+    [
+     "spoke before",
+     1,
+     1
+    ],
+    [
+     "said yes before",
+     1,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "new, mobile",
+     4,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "new, mobile",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     1,
+     0
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ],
+    [
+     "said yes before",
+     2,
+     1
+    ],
+    [
+     "spoke before",
+     2,
+     1
+    ],
+    [
+     "new, landline",
+     1,
+     0
+    ]
+   ],
+   "logs": {
+    "queue": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      1
+     ],
+     [
+      18,
+      1
+     ],
+     [
+      19,
+      1
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      0
+     ],
+     [
+      23,
+      1
+     ],
+     [
+      29,
+      0
+     ],
+     [
+      29,
+      0
+     ],
+     [
+      29,
+      0
+     ],
+     [
+      36,
+      0
+     ],
+     [
+      36,
+      0
+     ],
+     [
+      38,
+      1
+     ],
+     [
+      45,
+      0
+     ],
+     [
+      45,
+      1
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      24,
+      0
+     ],
+     [
+      25,
+      0
+     ],
+     [
+      28,
+      0
+     ],
+     [
+      28,
+      0
+     ]
+    ],
+    "order": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      0
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      0
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      14,
+      0
+     ],
+     [
+      15,
+      0
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      16,
+      0
+     ],
+     [
+      17,
+      0
+     ],
+     [
+      17,
+      1
+     ],
+     [
+      18,
+      1
+     ],
+     [
+      19,
+      1
+     ],
+     [
+      20,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      21,
+      0
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      22,
+      0
+     ],
+     [
+      22,
+      0
+     ]
+    ]
+   },
+   "group": {
+    "said yes before": 1.794,
+    "spoke before": 0.732,
+    "new, mobile": 1.038,
+    "new, landline": 0.813
+   },
+   "tries": [
+    1.045,
+    1.109,
+    1.082,
+    0.911,
+    0.738,
+    0.751,
+    0.662,
+    0.416
+   ]
+  }
+ ],
+ "outreach": {
+  "tries": 5,
+  "days": [
+   0,
+   2,
+   5,
+   9,
+   14
+  ],
+  "rest_days": 90
+ },
+ "leads": [
+  {
+   "company": "Bajaj Finance Limited",
+   "category": "Deposit taking / NBFC-ICC",
+   "group": "Bajaj",
+   "fit": true,
+   "score": 3,
+   "reason": "Phones borrowers and savers",
+   "Subject": "Do Bajaj Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers and savers. Who at Bajaj Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers and savers pick up? I would value your view from Bajaj Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Bajaj Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Shriram Finance Limited",
+   "category": "Deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 3,
+   "reason": "Phones borrowers and savers",
+   "Subject": "Do Shriram Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers and savers. Who at Shriram Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers and savers pick up? I would value your view from Shriram Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Shriram Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "LIC Housing Finance Limited",
+   "category": "Deposit taking / HFC",
+   "group": "",
+   "fit": true,
+   "score": 3,
+   "reason": "Phones borrowers and savers",
+   "Subject": "Do LIC Housing Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers and savers. Who at LIC Housing Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers and savers pick up? I would value your view from LIC Housing Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about LIC Housing Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Mahindra & Mahindra Financial Services Limited",
+   "category": "Deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 3,
+   "reason": "Phones borrowers and savers",
+   "Subject": "Do Mahindra & Mahindra Financial Services customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers and savers. Who at Mahindra & Mahindra Financial Services looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers and savers pick up? I would value your view from Mahindra & Mahindra Financial Services.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Mahindra & Mahindra Financial Services's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "PNB Housing Finance Limited",
+   "category": "Deposit taking / HFC",
+   "group": "",
+   "fit": true,
+   "score": 3,
+   "reason": "Phones borrowers and savers",
+   "Subject": "Do PNB Housing Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers and savers. Who at PNB Housing Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers and savers pick up? I would value your view from PNB Housing Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about PNB Housing Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Cholamandalam Investment and Finance Company Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Cholamandalam Investment and Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Cholamandalam Investment and Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Cholamandalam Investment and Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Cholamandalam Investment and Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Tata Capital Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "Tata",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Tata Capital customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Tata Capital looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Tata Capital.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Tata Capital's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Muthoot Finance Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Muthoot Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Muthoot Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Muthoot Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Muthoot Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Aditya Birla Capital Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Aditya Birla Capital customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Aditya Birla Capital looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Aditya Birla Capital.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Aditya Birla Capital's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "L&T Finance Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do L&T Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at L&T Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from L&T Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about L&T Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Bajaj Housing Finance Limited",
+   "category": "Non-deposit taking / HFC",
+   "group": "Bajaj",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Bajaj Housing Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Bajaj Housing Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Bajaj Housing Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Bajaj Housing Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "HDB Financial Services Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do HDB Financial Services customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at HDB Financial Services looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from HDB Financial Services.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about HDB Financial Services's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Piramal Finance Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Piramal Finance customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Piramal Finance looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Piramal Finance.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Piramal Finance's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "Sammaan Capital Limited",
+   "category": "Non-deposit taking / NBFC-ICC",
+   "group": "",
+   "fit": true,
+   "score": 2,
+   "reason": "Phones borrowers",
+   "Subject": "Do Sammaan Capital customers know it is you calling?",
+   "First email": "Hello [name], large lenders had until 1 February 2026 to move service calls to 1600 numbers. A new number is still an unknown number to many borrowers. Who at Sammaan Capital looks after how many of those calls get answered? If it is you, could we take 20 minutes on [day] to look at your answer rate and show how a verified name on the screen works?",
+   "LinkedIn note": "Hello [name], I am asking large lenders one question: since the move to 1600 numbers, do more or fewer borrowers pick up? I would value your view from Sammaan Capital.",
+   "Call opener": "Hello [name], this is [your name] from Truecaller. I have one question about Sammaan Capital's service calls. Do you know what share of them gets answered?"
+  },
+  {
+   "company": "REC Limited",
+   "category": "Infrastructure Finance Company",
+   "group": "",
+   "fit": false,
+   "score": 0,
+   "reason": "Lends to projects or holds shares, so it does not phone the public"
+  },
+  {
+   "company": "Power Finance Corporation Limited",
+   "category": "Infrastructure Finance Company",
+   "group": "",
+   "fit": false,
+   "score": 0,
+   "reason": "Lends to projects or holds shares, so it does not phone the public"
+  },
+  {
+   "company": "Indian Railway Finance Corporation Limited",
+   "category": "Infrastructure Finance Company",
+   "group": "",
+   "fit": false,
+   "score": 0,
+   "reason": "Lends to projects or holds shares, so it does not phone the public"
+  },
+  {
+   "company": "Tata Sons Private Limited",
+   "category": "Core Investment Company",
+   "group": "Tata",
+   "fit": false,
+   "score": 0,
+   "reason": "Lends to projects or holds shares, so it does not phone the public"
+  },
+  {
+   "company": "Housing and Urban Development Corporation Limited",
+   "category": "Infrastructure Finance Company",
+   "group": "",
+   "fit": false,
+   "score": 0,
+   "reason": "Lends to projects or holds shares, so it does not phone the public"
+  }
+ ]
+}
