@@ -1,5 +1,7 @@
 # Operator: who should we ring next?
 
+> **Who should the sales team ring next?** A simple queue finds 24% more yeses with the same number of real calls.
+
 **A sales team can only make so many calls. Which lead should get the next one, and when should you stop trying?** This project tests that on 105,754 real sales calls, then uses the answer to run a small outreach plan for a caller identity product.
 
 **[Take the night shift](https://harshpaswanpro.github.io/next-call-exchange/)** (works on a phone too)
@@ -86,3 +88,5 @@ In `exchange next`, each lead is name, group and try. The groups are 1 said yes 
 Moro, S., Rita, P., and Cortez, P. (2014). [Bank Marketing](https://doi.org/10.24432/C5K306), UCI Machine Learning Repository, CC BY 4.0. `data/calls.csv` keeps four columns of it. `exchange prepare` rebuilds the file from the original download.
 
 This is an independent student project, built with AI assistance. It is not connected with Truecaller or any company named here.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
